@@ -57,3 +57,8 @@ Khi đó sẽ có thông báo trên màn hình của user báo thanh toán thàn
 Tắt thông báo đi load lại trang thì sẽ có màn hình thông báo đơn hàng đã thành công
 ![image](https://github.com/user-attachments/assets/3415e9d2-1868-4648-afca-137b7e1a6223)
 
+Trang quản lý đơn hàng:
+![image](https://github.com/user-attachments/assets/d4fc22de-58ee-409f-b654-445e390ae014)
+
+Trang chi tiết đơn hàng:
+![image](https://github.com/user-attachments/assets/620fa4c7-daba-441a-9e21-4b5168046064)
