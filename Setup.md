@@ -6,7 +6,7 @@ Bước 2. Copy `.env.example` -> `.env`, thay đổi các thông tin cần thi�
 
 Bước 3. Chạy lệnh `composer install` 
 
-Bước 4. Chạy lệnh `npm run build` (node verison 20)
+Bước 4. Chạy lệnh `npm install`, `npm run build` (node verison 20)
 
 Bước 5. Chạy lệnh `php artisan key:generate`
 
